@@ -1,4 +1,4 @@
-hereimport 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 import 'free_studio.dart';
 
 void main() => runApp(const AiVideoApp());
